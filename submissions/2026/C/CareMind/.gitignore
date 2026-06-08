@@ -1,0 +1,57 @@
+.env
+.adk/
+**/.adk/
+.venv/
+__pycache__/
+md/
+Multi-Agent-System-for-SSE-Composite-Index-Prediction-main/
+
+*.py[cod]
+*.db
+my_agent/care_state.json
+my_agent/memory_store/
+uploads/
+.DS_Store
+*.log
+*.sqlite3
+*.bak
+*.swp
+*.tmp
+*.egg-info/
+dist/
+build/
+*.egg
+*.pyc
+*.pyo
+*.pyd
+*.cover
+.coverage
+htmlcov/
+.tox/
+.nox/
+.coverage.*
+.cache/
+nosetests.xml
+coverage.xml
+*.coverage
+
+# Frontend / Expo
+frontend/node_modules/
+frontend/.expo/
+frontend/web-build/
+frontend/dist/
+frontend/.env
+frontend/.env.*
+!frontend/.env.example
+!frontend/.env.production.example
+
+# Generated demo video artifacts
+docs/demo-video/generated/*.webm
+docs/demo-video/generated/*.mp4
+docs/demo-video/generated/*.mov
+
+# On-device LLM weights — too large for git (≥3 GB).
+# Place models under /models or at repo root; both are excluded.
+*.task
+*.litertlm
+models/
